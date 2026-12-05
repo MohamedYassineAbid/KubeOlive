@@ -80,6 +80,44 @@ flowchart TB
 
 ---
 
+## Platform in Action
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="docs/screenshots/kubeflow-dashboard.png"><img src="docs/screenshots/kubeflow-dashboard.png" alt="Kubeflow Central Dashboard"></a>
+      <br><b>Kubeflow Central Dashboard</b><br>
+      <sub>Per-user profile after GitLab OIDC login, with a custom MinIO Storage entry</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="docs/screenshots/minio-per-user-console.png"><img src="docs/screenshots/minio-per-user-console.png" alt="Per-user MinIO Console"></a>
+      <br><b>Per-User MinIO Console</b><br>
+      <sub>Dedicated MinIO instance with private <code>mlpipeline</code> and <code>mlflow</code> buckets</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="docs/screenshots/elyra-pipeline-editor.png"><img src="docs/screenshots/elyra-pipeline-editor.png" alt="Elyra visual pipeline editor"></a>
+      <br><b>Elyra Visual Pipeline Editor</b><br>
+      <sub>Notebooks wired as a DAG: preprocessing → train → evaluation</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="docs/screenshots/elyra-kfp-submission.png"><img src="docs/screenshots/elyra-kfp-submission.png" alt="Elyra job submission to KFP"></a>
+      <br><b>One-Click Submission to KFP</b><br>
+      <sub>Outputs land in the user's own <code>mlpipeline</code> bucket</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="docs/screenshots/kfp-run-graph.png"><img src="docs/screenshots/kfp-run-graph.png" alt="Kubeflow Pipelines run graph" width="70%"></a>
+      <br><b>Successful Pipeline Run</b><br>
+      <sub>All steps completed in the Kubeflow Pipelines run graph</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Virtual Machine & Network Topology
 
 All nodes run on a dedicated VLAN bridged via `vmbr0` on the Proxmox hypervisor.
@@ -160,7 +198,8 @@ All nodes run on a dedicated VLAN bridged via `vmbr0` on the Proxmox hypervisor.
 │   ├── 09-mlops-pipeline.md           # End-to-end ML training, tracking, and deployment
 │   ├── 10-recovery.md                 # Cluster recovery runbook after power cuts / reboots
 │   ├── 11-minio-per-user-isolation.md # Per-user isolated MinIO storage architecture
-│   └── COMPLETE-TECHNICAL-WALKTHROUGH.md # Consolidated platform guide
+│   ├── COMPLETE-TECHNICAL-WALKTHROUGH.md # Consolidated platform guide
+│   └── screenshots/                   # Platform UI screenshots used in this README
 │
 ├── scripts/                           # Operational tooling and automation runbooks
 │   ├── README.md                      # Usage guide for operational scripts
